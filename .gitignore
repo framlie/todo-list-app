@@ -1,0 +1,6 @@
+.gradle/
+local.properties
+/build
+**/build/
+Thumbs.db
+.DS_Store
